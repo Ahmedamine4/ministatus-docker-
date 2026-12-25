@@ -17,4 +17,4 @@ def version():
 
 @app.get("/hello/<nom>")
 def hello(nom):
-    return jsonify(message=f"Bonjour {name}")
+    return jsonify(message=f"Bonjour {nom}")
